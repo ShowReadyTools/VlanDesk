@@ -59,5 +59,15 @@ func checkForUpdate(repo: String) async -> Release? {
 }
 ```
 
-For a full in-app updater on a native Mac app, look at [Sparkle](https://sparkle-project.org);
-it needs signed builds (see SIGNING.md).
+## PowerShell (VlanDesk)
+
+```powershell
+function Test-UpdateAvailable([string]$Current) {
+    try {
+        $rel = Invoke-RestMethod -TimeoutSec 3 -Headers @{ Accept = 'application/vnd.github+json' } `
+            -Uri 'https://api.github.com/repos/ShowReadyTools/VlanDesk/releases/latest'
+        if ([version]($rel.tag_name.TrimStart('v')) -gt [version]$Current) { return $rel.html_url }
+    } catch { }   # offline or rate-limited: stay quiet
+    return $null
+}
+```
