@@ -4,7 +4,7 @@ Connect a Windows laptop to several tagged networks over one Ethernet cable. Eac
 
 For example, enter `10,20,30-32` to create five adapters. Hyper-V adds the tags on the wire. Your applications can use the Windows interfaces directly.
 
-**Windows only.** The macOS CI runner checks cross-compilation. Only the Windows runner produces a release. See the [field guide](docs/SETUP.md) for a worked example, troubleshooting and recovery.
+**Windows only.** Builds and UI tests run on Windows x64. See the [field guide](docs/SETUP.md) for a worked example, troubleshooting and recovery.
 
 ## Before you start
 
@@ -37,4 +37,5 @@ See [Contributing](CONTRIBUTING.md) to report bugs or propose changes.
 ## License
 
 [MIT](LICENSE).
+
 

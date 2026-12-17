@@ -14,6 +14,6 @@ VlanDesk.ps1 contains the WinForms interface, background discovery and network o
 
 Run the README commands in Windows PowerShell 5.1. Smoke.ps1 replaces the network providers with fixtures. Extend those fixtures for discovery failures and UI changes. Before testing writes on a spare wired setup, record the initial addresses and routes. Verify add, refresh, static IP, DHCP, removal and recovery. Confirm unrelated adapters are unchanged.
 
-The organization requires scripts/test.sh and scripts/build.sh on macOS. These run parser checks and cross-compile the launcher with Mono. That artifact lacks the Windows elevation manifest and is discarded. Only Windows runs the WinForms checks and builds release files. Neither CI job validates tagged traffic.
+Windows CI runs the WinForms checks and builds the x64 executable. Test tagged traffic separately on hardware.
 
 After merge and passing CI, maintainers tag the reviewed main commit with a version such as v2.4.0. The Release workflow builds from source on Windows and publishes a ZIP plus SHA256SUMS.txt. Verify the ZIP digest and contents before announcing it.
