@@ -6,7 +6,7 @@ For UI changes, include a screenshot with private details removed. For network c
 
 For bugs, include the VlanDesk version, Windows edition, NIC model, steps to reproduce and the redacted activity log. Remove customer names, network details and credentials. Avoid posting sensitive security reports publicly.
 
-Follow the [organization rules](https://github.com/ShowReadyTools/.github/blob/main/CONTRIBUTING.md). Changes require passing CI and maintainer approval. Only GitHub Actions builds release downloads. See the [security policy](https://github.com/ShowReadyTools/.github/blob/main/SECURITY.md) for private reporting.
+Follow the [organization rules](https://github.com/ShowReadyTools/.github/blob/main/CONTRIBUTING.md). Changes require passing CI and the AI review; the maintainer presses Merge on PRs from anyone else. Only GitHub Actions builds release downloads. See the [security policy](https://github.com/ShowReadyTools/.github/blob/main/SECURITY.md) for private reporting.
 
 ## Development and releases
 
