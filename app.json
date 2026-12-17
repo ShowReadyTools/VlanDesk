@@ -1,0 +1,1 @@
+{"name":"VlanDesk","description":"Manage tagged VLANs and IPv4 settings on one Ethernet NIC using Hyper-V.","category":"Networking","platforms":["Windows"],"maintainers":["Andor-Zed"],"status":"beta"}
